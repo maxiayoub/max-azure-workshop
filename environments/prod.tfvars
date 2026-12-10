@@ -16,13 +16,13 @@ spokes = {
   spoke1 = {
     address_space          = ["10.1.0.0/16"]
     workload_subnet_prefix = "10.1.0.0/24"
-    vm_size                = "Standard_B2s"
+    vm_size                = "Standard_B2as_v2"
     admin_username         = "azureuser"
   }
   spoke2 = {
     address_space          = ["10.2.0.0/16"]
     workload_subnet_prefix = "10.2.0.0/24"
-    vm_size                = "Standard_B2s"
+    vm_size                = "Standard_B2as_v2"
     admin_username         = "azureuser"
   }
 }
