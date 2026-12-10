@@ -1,0 +1,27 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfvars.secret
+.terraformrc
+terraform.rc
+
+# Secrets and keys
+*.pem
+*.key
+*.pfx
+id_rsa*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
