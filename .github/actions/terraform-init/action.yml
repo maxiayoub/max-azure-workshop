@@ -1,0 +1,18 @@
+name: terraform-init
+description: Install Terraform and initialize the Azure Storage backend with Entra ID auth
+
+runs:
+  using: composite
+  steps:
+    - uses: hashicorp/setup-terraform@v3
+      with:
+        terraform_version: 1.17.0
+
+    - shell: bash
+      run: |
+        terraform init -input=false \
+          -backend-config="resource_group_name=${STATE_RG}" \
+          -backend-config="storage_account_name=${STATE_SA}" \
+          -backend-config="container_name=${STATE_CONTAINER}" \
+          -backend-config="key=network-prod.tfstate" \
+          -backend-config="use_azuread_auth=true"
